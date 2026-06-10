@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fog Walkers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Atmospheric Effects -->
+<div id="particles"></div>
+<div id="lightning"></div>
+<div class="fog-overlay"></div>
+
+<!-- HEADER -->
+<header>
+    <h1 class="title">FOG WALKERS</h1>
+    <p class="subtitle">The Fog Awaits...</p>
+    <p class="intro">Elite Dead by Daylight survivors forged within the Entity’s Fog.</p>
+</header>
+
+<!-- TEAM STATS -->
+<section class="team-stats">
+
+    <div class="stat-box">
+        <h3>5</h3>
+        <p>Core Players</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>29</h3>
+        <p>Total Hours</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>100%</h3>
+        <p>Average Escape Rate</p>
+    </div>
+
+</section>
+
+<!-- HOME / PLAYERS -->
+<section id="home">
+
+    <div class="team-grid">
+
+        <div class="player-card" onclick="showPlayer('Goodddrraim')">
+            <h2>Goodddrraim</h2>
+            <p>Gen Rusher</p>
+        </div>
+
+        <div class="player-card" onclick="showPlayer('Broll1010')">
+            <h2>Broll1010</h2>
+            <p>Support</p>
+        </div>
+
+        <div class="player-card" onclick="showPlayer('Cincyitguy')">
+            <h2>Cincyitguy</h2>
+            <p>Looper</p>
+        </div>
+
+        <div class="player-card" onclick="showPlayer('SB ACE134427')">
+            <h2>SB ACE134427</h2>
+            <p>Strategest</p>
+        </div>
+
+        <div class="player-card" onclick="showPlayer('Gnomes8651')">
+            <h2>Gnomes8651</h2>
+            <p>Leader</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PLAYER PAGE -->
+<section id="player-page" class="hidden">
+
+    <button class="back-btn" onclick="goBack()">← Return to Fog</button>
+
+    <h2 id="player-name"></h2>
+
+    <div id="player-stats"></div>
+
+</section>
+
+<!-- JOIN SECTION -->
+<section id="join">
+
+    <h2>Enter The Fog</h2>
+
+    <form>
+
+        <input type="text" placeholder="Username" required>
+
+        <textarea placeholder="Tell us about yourself..." required></textarea>
+
+        <button type="submit">Join Fog Walkers</button>
+
+    </form>
+
+    <p class="discord">
+        Join our Discord for tryouts & updates
+    </p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
