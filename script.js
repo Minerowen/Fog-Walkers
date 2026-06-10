@@ -35,9 +35,9 @@ const players = {
 
     "Gnomes8651": {
         role: "Leader",
-        hours: "N/A",
-        Killer: "N/A",
-        Survivor: "N/A"
+        hours: "56",
+        Killer: "Xenomorph",
+        Survivor: "Steve Harrington"
     }
 };
 

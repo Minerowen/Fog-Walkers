@@ -98,12 +98,12 @@ header{
 .title{
     font-size:6rem;
     letter-spacing:8px;
-    color:#ff0000;
+    color:#ff00ff;
 
     text-shadow:
-        0 0 10px #ff0000,
-        0 0 25px #ff0000,
-        0 0 60px #660000;
+        0 0 10px #b700ff,
+        0 0 25px #c300ff,
+        0 0 60px #5e0066;
 
     animation:flicker 4s infinite;
 }
@@ -155,7 +155,7 @@ header{
 
 .stat-box h3{
     font-size:2.5rem;
-    color:#ff0000;
+    color:#ff00f2;
 }
 
 /* ===== TEAM GRID ===== */
@@ -216,15 +216,15 @@ header{
 
 .player-card:hover{
     transform:translateY(-12px) scale(1.03);
-    border-color:#ff0000;
+    border-color:#ea00ff;
 
     box-shadow:
-        0 0 20px #ff0000,
-        0 0 50px rgba(255,0,0,0.4);
+        0 0 20px #d400ff,
+        0 0 50px rgba(195, 0, 255, 0.4);
 }
 
 .player-card h2{
-    color:#ff4444;
+    color:#c444ff;
     margin-bottom:5px;
 }
 
@@ -240,7 +240,7 @@ header{
 }
 
 .back-btn{
-    background:#aa0000;
+    background:#8800aa;
     border:none;
 
     padding:12px 20px;
@@ -255,11 +255,11 @@ header{
 
 #player-name{
     font-size:3rem;
-    color:#ff4444;
+    color:#ca44ff;
 
     margin-bottom:20px;
 
-    text-shadow:0 0 20px red;
+    text-shadow:0 0 20px rgb(153, 0, 255);
 }
 
 #player-stats{
@@ -283,7 +283,7 @@ header{
 
 #join h2{
     font-size:3rem;
-    color:#ff0000;
+    color:#8c00ff;
     margin-bottom:20px;
 }
 
@@ -314,7 +314,7 @@ textarea{
 form button{
     padding:14px 30px;
 
-    background:#cc0000;
+    background:#7a00cc;
     color:white;
 
     border:none;
@@ -328,8 +328,8 @@ form button{
 
 form button:hover{
     box-shadow:
-        0 0 20px red,
-        0 0 40px red;
+        0 0 20px rgb(140, 0, 255),
+        0 0 40px rgb(140, 0, 255);
 }
 
 .discord{
